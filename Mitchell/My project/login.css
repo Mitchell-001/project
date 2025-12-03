@@ -1,0 +1,105 @@
+img{
+    width: 40vw;
+    height: 100vh;
+    margin-bottom: -50px;
+    gap: 30px;
+}
+.cost{
+    display: flex;
+}
+nav{
+    display: flex;
+    gap: 30px       ;
+    padding-top: 10px;
+    align-items: center;
+    justify-content: center;
+}
+form{
+    background-color: aqua;
+    height: 85;
+    width: 42vw;
+}
+.done{
+    margin-left: 29px;
+}
+input{
+    padding: 8px;
+    border-radius: 5px;
+    border: none;
+    box-shadow: 0 0 2px 3px rgba(37, 37, 104, 0.396);
+    margin-right: 25px;
+}
+.time{
+    display: flex;
+}
+
+#Email{
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+#Password{
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+#Username{
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+#ConfirmPassword{
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+img{
+    margin-left: -8px;
+    margin-top: -8px;
+    margin-bottom: -100px;
+}
+.see{
+    width: 440px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.brave{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+h4{
+    padding-top: 20px;
+}
+select{
+    border: none;
+    text-decoration: none;
+
+}
+label{
+    font-size: small;
+    font-weight: lighter;
+}
+.score{
+    justify-items: center;
+}
+#ring{
+ border-radius: 5px;
+ border: 2px solid rgb(68, 68, 251);
+}
+#rang{
+border-radius: 5px;
+border: 2px solid rgb(248, 47, 47);
+}
+#read{
+    justify-items: center;
+}
+#run{
+    justify-items: space-around;
+}
+#race{
+    background-color: blue;
+}
+
+
+
+
+
+
+
+
